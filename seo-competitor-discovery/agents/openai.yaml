@@ -1,0 +1,3 @@
+interface:
+  display_name: "SEO 竞争对手筛选"
+  default_prompt: "使用 $seo-competitor-discovery 帮我调查指定网站及目标国家的 SEO 竞争对手，并输出完整报告。"
