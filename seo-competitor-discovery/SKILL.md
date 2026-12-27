@@ -1,9 +1,17 @@
 ---
 name: seo-competitor-discovery
-description: Find and rank real Google SEO competitors for a product or website using repeat appearances and organic positions across intent-balanced keyword groups. Use when the user needs the top SEO competitors with keyword demand and difficulty, ranked competitors, and page-level referring-domain benchmarks before keyword-gap analysis or backlink outreach.
+description: "筛选真实 Google SEO 竞争对手并制作关键词机会报告。用于“帮我查 SEO 对手”“找最强 SEO 竞品”“做完整 SEO 调研”“查关键词排名和竞争门槛”。不用于仅检查自己网站的技术问题。"
 ---
 
 # SEO competitor discovery
+
+## 中文调用方式
+直接使用自然中文即可，无须记住英文 Skill 名称：
+- 帮我查 SEO 竞争对手。
+- 帮我做完整 SEO 调研，按国家筛选关键词和最强对手。
+- 帮我查关键词排名、难度和竞争页外链门槛。
+
+仅筛选对手时停在排名与名单；完整报告按下方流程补充关键词数据和页面级外链基准。
 
 ## Scope and stage gate
 Identify who actually competes for target searches, not merely similar apps or high-authority domains. End with a ranked product-site shortlist (normally 5), separate SERP obstacles and tool/content benchmarks, full raw results, and a visual HTML report. When the user requests the complete report, include demand, difficulty and observed page-level link benchmarks as distinct research stages. If the user wants only competitor discovery, stop after scoring and reporting the shortlist. Do not start backlink-source mining, keyword-gap execution, page redesign, purchases or outreach unless authorized.
